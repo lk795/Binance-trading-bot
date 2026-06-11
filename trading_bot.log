@@ -1,0 +1,13 @@
+2026-06-11 23:45:24,587 ERROR trading_bot - Invalid input: price is required
+2026-06-11 23:45:24,847 INFO trading_bot - Placing BUY MARKET order for BTCUSDT
+2026-06-11 23:45:24,847 ERROR trading_bot - Configuration error: BINANCE_API_KEY and BINANCE_API_SECRET environment variables must be set
+2026-06-12 00:31:20,912 INFO trading_bot - Placing BUY MARKET order for BTCUSDT
+2026-06-12 00:31:20,915 DEBUG trading_bot - Binance request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1781204480913}
+2026-06-12 00:31:22,880 DEBUG trading_bot - Binance response status=200 body={'orderId': 14867083472, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'tAs2auYZcqFNhLPqBMx6rX', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQty': '0.0010', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1781204482668}
+2026-06-12 00:31:22,883 INFO trading_bot - Order placed: orderId=14867083472 status=FILLED
+2026-06-12 00:33:39,843 INFO trading_bot - Placing SELL LIMIT order for BTCUSDT
+2026-06-12 00:33:39,843 ERROR trading_bot - Configuration error: BINANCE_API_KEY and BINANCE_API_SECRET environment variables must be set
+2026-06-12 00:36:22,518 INFO trading_bot - Placing SELL LIMIT order for BTCUSDT
+2026-06-12 00:36:22,519 DEBUG trading_bot - Binance request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '65000', 'timeInForce': 'GTC', 'timestamp': 1781204782519}
+2026-06-12 00:36:24,194 DEBUG trading_bot - Binance response status=200 body={'orderId': 14868451931, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'BvkbSfSPKDQ5pUcXeQUD46', 'price': '65000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1781204783992}
+2026-06-12 00:36:24,197 INFO trading_bot - Order placed: orderId=14868451931 status=NEW
